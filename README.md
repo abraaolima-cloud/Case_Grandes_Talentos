@@ -59,7 +59,7 @@ flowchart LR
 
 ## 🏆 Proposta de ranking
 
-Como a taxa de certificação ficou próxima de 100% em quase todas as diretorias, ela sozinha não separa as melhores. Propus ordenar pelo **volume de participantes certificados**, que reconhece a capacidade de mobilização de cada diretoria, e usar a taxa de certificação como critério de desempate.
+Como a taxa de certificação ficou próxima de 100% em quase todas as diretorias, ela sozinha não separa as melhores. Propus priorizar o **volume de participantes inscritos** de cada diretoria, reconhecendo a capacidade de mobilização e o alcance do programa, mostrando ao lado o total de certificados e a taxa de certificação.
 
 ## 🖼️ O painel
 
